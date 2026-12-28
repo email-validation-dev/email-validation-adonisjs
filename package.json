@@ -1,0 +1,54 @@
+{
+  "name": "@email-validation/adonisjs",
+  "version": "1.1.4",
+  "description": "A VineJS rule for AdonisJS that checks an email address can receive mail, with the email-validation.org API.",
+  "keywords": [
+    "adonisjs",
+    "adonis",
+    "vinejs",
+    "vine",
+    "validation",
+    "email",
+    "email-validation",
+    "email-verification",
+    "signup"
+  ],
+  "homepage": "https://email-validation.org/",
+  "author": "Email Validation LLC <support@email-validation.org>",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "peerDependencies": {
+    "@vinejs/vine": "^3.0.0 || ^4.0.0"
+  },
+  "dependencies": {
+    "@email-validation/sdk": "^1.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/email-validation-dev/email-validation-adonisjs.git"
+  },
+  "bugs": {
+    "email": "support@email-validation.org"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
