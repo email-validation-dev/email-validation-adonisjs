@@ -2,6 +2,14 @@
 
 All notable changes to `@email-validation/adonisjs`. Semantic Versioning.
 
+## [1.1.6] - 2026-12-31
+
+- Security fixes. Please update to 1.1.6.
+
+## [1.1.5] - 2026-12-31
+
+- Built with the types of our JavaScript SDK 1.3.1. No change in the code.
+
 ## [1.1.4] - 2026-12-28
 
 - Built with the types of our JavaScript SDK 1.3.0. No change in the code.
