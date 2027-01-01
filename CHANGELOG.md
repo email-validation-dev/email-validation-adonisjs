@@ -2,6 +2,11 @@
 
 All notable changes to `@email-validation/adonisjs`. Semantic Versioning.
 
+## [1.1.8] - 2027-01-01
+
+- The instructions in the download now install the package from npm. No change in the code. Please update to
+  1.1.8.
+
 ## [1.1.7] - 2026-12-31
 
 - Built with the types of our JavaScript SDK 1.3.2. No change in the code.

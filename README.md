@@ -39,7 +39,7 @@ the key only to our two hosts, redirects never followed); `@vinejs/vine` (3 or 4
 `deliverableEmail()` returns the two arguments of your own `vine.createRule()`. Node.js 24 or newer (the SDK's
 `engines`, and what AdonisJS 7 asks for).
 
-**Tested with:** VineJS 4.4.0 and 3.0.1, TypeScript 7.0.2, on Node.js 24.22.3. On 2026-12-05 the package installed with `npm install` next to VineJS 4.4.0 (and, in a second folder, 3.0.1) from npm (npm installed the SDK 1.1.0 from npm),
+**Tested with:** VineJS 4.4.0 and 3.0.1, TypeScript 7.0.2, on Node.js 24.22.3. On 2026-12-05 an earlier version installed with `npm install` next to VineJS 4.4.0 (and, in a second folder, 3.0.1) from npm (npm installed the SDK 1.1.0 from npm),
 and the rule refused `no_mailbox@sandbox.email-validation.org` with VineJS's own error and passed
 `accepted@sandbox.email-validation.org` (our API: a local stand-in). Setup guide: https://email-validation.org/docs/guides/adonisjs/. Not yet tried in a real production app.
 
